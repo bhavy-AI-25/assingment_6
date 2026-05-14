@@ -1,0 +1,9 @@
+num1 = 4
+print("number 1 = ",num1)
+num2 = 5
+print("number 2 = ",num2)
+temp = num2
+num2 = num1
+num1 = temp
+print("number 2 now = ",num2)
+print("number 1 now = ",num1)
